@@ -1,4 +1,4 @@
-# 
+# Enhance your Polymarket trading with Polymarket elite bot: market-making & order-book-analysis, the #1 bot. Includes market-making and order-book-analysis for a smoother and more
 
 
 
